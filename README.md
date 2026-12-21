@@ -16,10 +16,10 @@ The lectures and the seminar take place on the **Xuhui Campus of Shanghai Jiao T
 
 | Lecture | Date | Time | Room |
 |---|---|---|---|
-| [Seminar](https://www.acem.sjtu.edu.cn/academic/100167.html): Structural Reinforcement Learning for Heterogeneous Agent Macroeconomics | Tuesday, December 29 | 14:00–15:30 | Pao Sui-Loong Library A503 (包兆龙图书馆 A503) |
 | 1. Deep Learning for Solving Heterogeneous Agents Models | Wednesday, December 30 | 12:00–13:30 | Pao Sui-Loong Library A409 (包兆龙图书馆 A409) |
 | 2. Deep Learning for Strategic Equilibrium: Dynamic Oligopoly Models | Wednesday, December 30 | 15:30–17:00 | Pao Sui-Loong Library A409 (包兆龙图书馆 A409) |
 | 3. Deep Learning for Continuous Time Models and Structural Estimation | Thursday, December 31 | 12:00–13:30 | Pao Sui-Loong Library A503 (包兆龙图书馆 A503) |
+| [Seminar](https://www.acem.sjtu.edu.cn/academic/100167.html): Structural Reinforcement Learning for Heterogeneous Agent Macroeconomics | Tuesday, December 29 | 14:00–15:30 | Pao Sui-Loong Library A503 (包兆龙图书馆 A503) |
 
 - **[Reading List (PDF)](Reading_List.pdf)** — suggested preparation plus core and background readings
 
@@ -31,10 +31,10 @@ The three lectures cover deep-learning methods for dynamic economic models with 
 
 | # | Lecture | Slides | Method | Core reading | Code |
 |---|---------|:---:|--------|--------------|------|
-| – | **Seminar: Structural Reinforcement Learning for Heterogeneous Agent Macroeconomics** | – | Replace the distribution with low-dimensional *prices* as state variables; agents learn equilibrium price dynamics from simulated paths and optimize via structural policy gradient. | [Yang, Wang, Schaab & Moll (2025)](Readings/SRL_paper.pdf) | [SRL tutorials](https://github.com/StructuralRL/SRL) |
 | 1 | **Deep Learning for Solving Heterogeneous Agents Models** | *Coming soon* | Use neural networks to parameterize high-dimensional value and policy functions in heterogeneous agent models, with the cross-sectional distribution represented by *learned generalized moments*; trained along simulated paths. | [Han, Yang & E (2026)](Readings/DeepHAM_paper.pdf), *Quantitative Economics* | [Tutorial 1: DeepHAM on Colab](Tutorials/Tutorial1) |
 | 2 | **Deep Learning for Strategic Equilibrium: Dynamic Oligopoly Models** | *Coming soon* | Use deep learning to solve Ericson–Pakes type dynamic oligopoly models, and estimate them with deep-learning-based maximum likelihood. | Xu & Yang (2026), *Markov Perfect Industry Dynamics with Deep Learning* ([project page](https://yangycpku.github.io/DeepIO/)) | [Tutorial 2: DeepIO notebooks](https://github.com/yangycpku/DeepIO) |
 | 3 | **Deep Learning for Continuous Time Models and Structural Estimation** | *Coming soon* | Heterogeneous agent models in continuous time: general equilibrium as a high-dimensional PDE with the distribution as a state variable, solved globally by deep learning and estimated via SMM. | [Payne, Rebei & Yang (2026)](Readings/DeepSAM_paper.pdf), *conditionally accepted, Econometrica* | [Tutorial 3: DeepSAM on Colab](Tutorials/Tutorial_DeepSAM) |
+| – | **Seminar: Structural Reinforcement Learning for Heterogeneous Agent Macroeconomics** | – | Replace the distribution with low-dimensional *prices* as state variables; agents learn equilibrium price dynamics from simulated paths and optimize via structural policy gradient. | [Yang, Wang, Schaab & Moll (2025)](Readings/SRL_paper.pdf) | [SRL tutorials](https://github.com/StructuralRL/SRL) |
 
 Materials: [`Lectures/`](Lectures) (slides) · [`Tutorials/`](Tutorials) (code walkthroughs) · [`Readings/`](Readings) (papers).
 
