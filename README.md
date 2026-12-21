@@ -8,18 +8,18 @@ This is the teaching repository for the mini-course **Machine Learning for Dynam
 
 **Instructor:** [Yucheng Yang](https://sites.google.com/site/yangyucheng1993/home) — University of Zurich · <yucheng.yang@uzh.ch>
 
-Lecture slides, code, and readings are posted here as the course approaches.
+Lecture slides, code, and readings are posted here and updated as the course progresses.
 
 ## Schedule
 
-The lectures and the seminar take place on the **Xuhui Campus of Shanghai Jiao Tong University**:
+The lectures and the seminar take place on the **Xuhui Campus of Shanghai Jiao Tong University** (上海交通大学徐汇校区):
 
 | Lecture | Date | Time | Room |
 |---|---|---|---|
-| 1. Deep Learning for Solving Heterogeneous Agents Models | Wednesday, December 30 | 12:00–13:30 | Pao Sui-Loong Library A409 |
-| 2. Deep Learning for Strategic Equilibrium: Dynamic Oligopoly Models | Wednesday, December 30 | 15:30–17:00 | Pao Sui-Loong Library A409 |
-| 3. Deep Learning for Continuous Time Models and Structural Estimation | Thursday, December 31 | 12:00–13:30 | Pao Sui-Loong Library A503 |
-| [Seminar](https://www.acem.sjtu.edu.cn/academic/100167.html): Structural Reinforcement Learning for Heterogeneous Agent Macroeconomics | Tuesday, December 29 | 14:00–15:30 | Antai College of Economics and Management A503 |
+| 1. Deep Learning for Solving Heterogeneous Agents Models | Wednesday, December 30 | 12:00–13:30 | Pao Sui-Loong Library A409 (包兆龙图书馆 A409) |
+| 2. Deep Learning for Strategic Equilibrium: Dynamic Oligopoly Models | Wednesday, December 30 | 15:30–17:00 | Pao Sui-Loong Library A409 (包兆龙图书馆 A409) |
+| 3. Deep Learning for Continuous Time Models and Structural Estimation | Thursday, December 31 | 12:00–13:30 | Pao Sui-Loong Library A503 (包兆龙图书馆 A503) |
+| [Seminar](https://www.acem.sjtu.edu.cn/academic/100167.html): Structural Reinforcement Learning for Heterogeneous Agent Macroeconomics | Tuesday, December 29 | 14:00–15:30 | Antai College of Economics and Management A503 (安泰经济与管理学院 A503) |
 
 - **[Reading List (PDF)](Reading_List.pdf)** — suggested preparation plus core and background readings
 
