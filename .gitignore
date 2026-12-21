@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Reading list: publish the compiled PDF only, not the source
+Reading_List.tex
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# DeepSAM tutorial: files written at run time by solve_steady_state(), and executed copies
+Tutorials/Tutorial_DeepSAM/*.npy
+Tutorials/Tutorial_DeepSAM/agg_shock_*/
+Tutorials/Tutorial_DeepSAM/outputs/
+Tutorials/**/*_output.ipynb
+__pycache__/
