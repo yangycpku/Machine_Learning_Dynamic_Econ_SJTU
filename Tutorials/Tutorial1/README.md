@@ -1,7 +1,7 @@
 # Tutorial 1: DeepHAM on Google Colab
 
 Tutorial for **Lecture 1, Deep Learning for Solving Heterogeneous Agents Models**, of the SJTU
-Mini-Course on Machine Learning for Dynamic Economic Models (December 30–31, 2026).
+Mini-Course on Machine Learning for Dynamic Economic Models (December 28–31, 2026).
 
 DeepHAM solves heterogeneous-agent models with aggregate shocks by (i) representing the
 wealth distribution with a small number of **generalized moments**, basis functions learned

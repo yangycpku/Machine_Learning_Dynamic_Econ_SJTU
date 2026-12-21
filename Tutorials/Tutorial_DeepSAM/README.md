@@ -2,7 +2,7 @@
 
 Tutorial for **Lecture 3, Deep Learning for Continuous Time Models and Structural
 Estimation**, of the SJTU Mini-Course on Machine Learning for Dynamic Economic Models
-(December 30–31, 2026).
+(December 28–31, 2026).
 
 The model is the labour search-and-matching economy of Section 3 of *Deep Learning for
 Search and Matching Models* (Payne, Rebei & Yang): **two-sided heterogeneity** (worker types
